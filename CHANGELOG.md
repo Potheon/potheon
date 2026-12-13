@@ -4,11 +4,11 @@ What changed for users in each version of Potheon, newest first. One version num
 
 Potheon updates itself. To install the newest version by hand, [download it here](https://api.potheon.com/download?from=readme).
 
-## 0.5.6 (beta, 13 Dec 2026)
+## 0.5.7 (beta, 13 Dec 2026)
 
 Updates from 0.5.5 keep everything you've scanned: nothing is rescanned, and search works
-as in 0.5.5. This version fixes the first start on a new PC, from a test on a slow, clean
-Windows PC.
+as in 0.5.5. This version fixes the first start and first scan on a new PC, from tests on a
+slow, clean Windows PC. (0.5.6 was tested but not released; its fixes are all here.)
 
 ### Fixed
 - **A slow first start waits instead of failing**: the first start after installing
@@ -54,6 +54,14 @@ Windows PC.
   570 MB) is now downloaded during the first scan, with the others. If a search still
   has to wait for a download, it says so, with the size.
 - **The website and guides give the real download size**: about 2.7 GB, not about 2 GB.
+- **A busy index no longer makes a video fail on the first scan**: on a slow PC, a
+  video could end up "with problems" ("database is locked") because Potheon's index
+  was busy saving something else for too long. Potheon now waits and tries that step
+  again, so the video is scanned normally.
+- **The picture search model downloads after the quick first pass**: during your first
+  scan, Potheon downloads the model that Shots searches need (about 540 MB). It now
+  waits until the scan has read every file, so the download doesn't slow down the first
+  part of the scan on a slow disk.
 
 ## 0.5.5 (beta, 8 Dec 2026)
 

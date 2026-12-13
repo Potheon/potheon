@@ -32,7 +32,7 @@ Potheon runs on Windows 10 (64-bit) and Windows 11.
 
 ### Step 1: Download the installer
 
-Go to [potheon.com/download.html](https://potheon.com/download.html) and click
+Go to [potheon.com/download](https://potheon.com/download) and click
 **Download free** (beta testers: the link in your invite e-mail is the same file). The
 file is called **Potheon-setup.exe** and is about 130 MB.
 
