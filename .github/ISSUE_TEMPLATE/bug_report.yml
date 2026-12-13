@@ -1,0 +1,78 @@
+name: Bug report
+description: Something in Potheon doesn't work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for telling us. Please don't paste licence keys, e-mail addresses or anything
+        private here: this page is public. For a licence, payment or refund, e-mail
+        support@potheon.com instead.
+
+        Tip: **Report a problem** in Potheon's Settings sends us the details we need (without
+        your file names). If you used it, say so below.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what you saw instead.
+      placeholder: |
+        I searched for "running in the rain" on the Shots tab and...
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen again?
+      description: The steps, one per line, if you know them.
+      placeholder: |
+        1. Open Potheon
+        2. Go to the Library tab
+        3. ...
+  - type: input
+    id: version
+    attributes:
+      label: Potheon version
+      description: Shown in Settings, at the bottom.
+      placeholder: "0.5.6"
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where were you using Potheon?
+      options:
+        - Desktop app
+        - Premiere Pro panel
+        - After Effects panel
+        - Installer or update
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: editor-version
+    attributes:
+      label: Editor version (if it's a panel)
+      placeholder: "Premiere Pro 2025"
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: "Windows 11"
+  - type: input
+    id: pc
+    attributes:
+      label: Graphics card and memory (if you know them)
+      placeholder: "8 GB graphics card, 16 GB memory"
+  - type: dropdown
+    id: reported-in-app
+    attributes:
+      label: Did you also send "Report a problem" from Potheon?
+      options:
+        - "No"
+        - "Yes"
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Drag pictures here if they help. Crop out anything private.

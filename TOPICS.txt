@@ -1,0 +1,17 @@
+Repo description (one line, for the "About" box):
+Find the exact shot or line in your own videos: search by dialogue, what's on screen, who appears, or a screenshot. For anime/AMV editors. Windows, runs locally. Premiere Pro and After Effects panels.
+
+Website (for the "About" box):
+https://potheon.com/?ref=github
+
+Topics:
+amv
+anime
+video-search
+premiere-pro
+after-effects
+video-editing
+ai
+transcription
+windows
+offline

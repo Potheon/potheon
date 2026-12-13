@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question or share an idea
+    url: https://github.com/potheon/potheon/discussions
+    about: Questions about using Potheon, and ideas for it, go in Discussions.
+  - name: Licence, payment or refund
+    url: mailto:support@potheon.com
+    about: Anything private. E-mail support@potheon.com; please don't post it here.
+  - name: Guides
+    url: https://github.com/potheon/potheon/tree/main/docs
+    about: Step-by-step guides, including "When something goes wrong".
