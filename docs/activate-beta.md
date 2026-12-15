@@ -19,6 +19,23 @@ Part 1. Then come back here.
 
 ---
 
+## The quick way: one click
+
+Newer invite e-mails have a big **Activate in Potheon** button at the top.
+
+1. Install Potheon first (the e-mail's **Download it** link), if you haven't yet.
+2. On your Windows PC, open the invite e-mail and click **Activate in Potheon**.
+3. A page on potheon.com opens. Click **Open Potheon**.
+4. Your browser asks whether to open Potheon. Click **Open**.
+
+Potheon opens and activates your key. That's it: skip to [Step 5](#step-5-check-it-worked)
+to check it worked.
+
+Reading the e-mail on your phone? The page says **Potheon runs on your Windows PC** and offers
+**E-mail me this link**: send it to yourself, then open it on your PC. If nothing happens
+when you click **Open Potheon**, or your e-mail has no button, use the steps below: they
+work every time.
+
 ## Step 1: Find your invite e-mail
 
 Look for an e-mail from **Potheon** with the subject **Your Potheon beta key and

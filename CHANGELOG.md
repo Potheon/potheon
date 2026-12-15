@@ -4,6 +4,37 @@ What changed for users in each version of Potheon, newest first. One version num
 
 Potheon updates itself. To install the newest version by hand, [download it here](https://api.potheon.com/download?from=readme).
 
+## 0.5.8 (beta, 14 Dec 2026)
+
+Updates from 0.5.7 keep everything you've scanned: nothing is rescanned. This version adds
+one-click activation from the invite e-mail and clearer messages on a slow first scan.
+
+### New
+- **Activate with one click**: the beta invite now opens with an **Activate in Potheon**
+  button. On your Windows PC it opens a page on potheon.com with an **Open Potheon**
+  button, and Potheon activates your key by itself, with nothing to copy or paste. Potheon
+  comes to the front and says "Potheon is activated: Creator beta", or what went wrong and
+  how to paste the key by hand (Settings, Licence). If Potheon is already open, the link
+  goes to it; if it's still starting, the key is activated as soon as it's ready. On a
+  phone, the page offers to e-mail you the link so you can open it on your PC. The key is
+  still in the e-mail, with the download link, if you'd rather paste it.
+- **Install count**: after installing or updating, Potheon sends one anonymous note
+  ("installed" or "updated" and the version number) so we know how many installs
+  finish. Nothing that identifies you or your PC is sent (see the privacy policy).
+
+### Fixed
+- **A slow first scan on a PC without a graphics card explains itself**: loading the
+  speech model can take about 10 minutes there the first time. The Library now says
+  "Loading the speech model: 3 min so far", with "without a graphics card this can take
+  up to 15 minutes; the first time is the slowest" under the progress bar instead of
+  "working out the time left…", and "you can already search pictures while this loads"
+  once some pictures can be searched.
+- **The first search after a scan is quicker, and says why when it waits**: when a scan
+  finishes, Potheon loads the search models in the background (only with memory to
+  spare), so the first search doesn't wait for them. If a search does have to wait, it
+  says "Loading the search model (the first search waits for this, usually under a
+  minute)…".
+
 ## 0.5.7 (beta, 13 Dec 2026)
 
 Updates from 0.5.5 keep everything you've scanned: nothing is rescanned, and search works
